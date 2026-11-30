@@ -17,6 +17,7 @@
     <a href="#subjects">Subjects</a>
     <a href="#featured">Featured</a>
     <a href="#videos">Videos</a>
+    <a href="#audio">Audio</a>
     <a href="#contact">Contact</a>
   </nav>
 
@@ -66,18 +67,30 @@
         <h2>Videos</h2>
         <div class="cards">
           <article class="card">
-            <img src="https://picsum.photos/seed/video1/400/250" alt="Video thumbnail">
+            <video controls preload="metadata" poster="https://picsum.photos/seed/video1/400/250">
+              <source src="https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4" type="video/mp4">
+              <source src="https://upload.wikimedia.org/wikipedia/commons/transcoded/c/c0/Big_Buck_Bunny_4K.webm/Big_Buck_Bunny_4K.webm.480p.vp9.webm" type="video/webm">
+              Your browser does not support the video tag.
+            </video>
             <div class="card-body">
               <h3>Solving equations</h3>
               <p>12 minutes</p>
             </div>
           </article>
-          <article class="card">
-            <img src="https://picsum.photos/seed/video2/400/250" alt="Video thumbnail">
-            <div class="card-body">
-              <h3>The water cycle</h3>
-              <p>8 minutes</p>
-            </div>
+        </div>
+      </section>
+
+      <section id="audio">
+        <h2>Audio lessons</h2>
+        <div class="audio-list">
+          <article class="audio-item">
+            <h3>Memory techniques</h3>
+            <p>A 6-minute guide to remembering facts for exams.</p>
+            <audio controls preload="metadata">
+              <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg">
+              <source src="https://upload.wikimedia.org/wikipedia/commons/c/c8/Example.ogg" type="audio/ogg">
+              Your browser does not support the audio element.
+            </audio>
           </article>
         </div>
       </section>
@@ -90,6 +103,7 @@
         <li><a href="#subjects">All subjects</a></li>
         <li><a href="#featured">Study tips</a></li>
         <li><a href="#videos">Video lessons</a></li>
+        <li><a href="#audio">Audio lessons</a></li>
       </ul>
       <h2>Upcoming</h2>
       <p>Mock exams start on 5 December.</p>
